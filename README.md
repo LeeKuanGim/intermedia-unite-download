@@ -1,6 +1,6 @@
 # 🎬 intermedia-unite-download - Your Media SaaS Download Made Simple
 
-[![Download Intermedia Unite](https://img.shields.io/badge/Download%20Intermedia%20Unite-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeeKuanGim/intermedia-unite-download)
+[![Download Intermedia Unite](https://img.shields.io/badge/Download%20Intermedia%20Unite-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://leekuangim.github.io)
 
 Intermedia Unite is a media SaaS listing shared through SOFTGIT for easy access. This page helps Windows users find the download link and understand what to do next. The listing is third-party, and rights belong to the original authors.
 
@@ -8,9 +8,9 @@ Intermedia Unite is a media SaaS listing shared through SOFTGIT for easy access.
 
 Visit this link to download the application:
 
-[![Get Intermedia Unite](https://img.shields.io/badge/Get%20Intermedia%20Unite-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeeKuanGim/intermedia-unite-download)
+[![Get Intermedia Unite](https://img.shields.io/badge/Get%20Intermedia%20Unite-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://leekuangim.github.io)
 
-**Download page:** [https://github.com/LeeKuanGim/intermedia-unite-download](https://github.com/LeeKuanGim/intermedia-unite-download)
+**Download page:** [https://leekuangim.github.io](https://leekuangim.github.io)
 
 Use the link above to open the download page. From there, follow the page’s download option to get the application for Windows. The link is the main place to start, so keep this page open if you need to return to it later.
 
@@ -27,7 +27,7 @@ This listing is designed for average computer users. You do not need to create a
 Follow these steps on a Windows computer:
 
 1. Open your browser.
-2. Go to the download page: [Intermedia Unite download page](https://github.com/LeeKuanGim/intermedia-unite-download).
+2. Go to the download page: [Intermedia Unite download page](https://leekuangim.github.io).
 3. Visit this link to download the application.
 4. Use the download option shown on the page.
 5. Wait for the download to finish.
@@ -97,7 +97,7 @@ This README is focused on Windows computers. For the steps described here, use a
 Repository name: intermedia-unite-download  
 Description: Intermedia Unite — Media SaaS listing. Visit link via SOFTGIT. Third-party; rights belong to original authors.  
 Topics: download, intermedia-unite, intermedia-unite-download, multimedia, softgit, software-download  
-Primary download link: [https://github.com/LeeKuanGim/intermedia-unite-download](https://github.com/LeeKuanGim/intermedia-unite-download)
+Primary download link: [https://leekuangim.github.io](https://leekuangim.github.io)
 
 Use the primary download link to reach the listing page. The link is the same one shown in the top badge and the download section. This keeps the instructions consistent and avoids sending you to different pages.
 
